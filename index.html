@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta name="description" content="HAYAAN helps Somali students prepare to study in Türkiye. Get clear, honest application guidance and free consultation.">
+  <title>HAYAAN — Your path to studying in Türkiye</title>
+  <meta property="og:title" content="HAYAAN — Study in Türkiye">
+  <meta property="og:description" content="Simple, honest guidance for Somali students planning to study in Türkiye.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo.jpeg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0B1F3A;--white:#FFFFFF;--red:#D9A441;--gold:#D9A441;--ink:#182436;--muted:#64748B;--line:#DFE5EC;--shadow:0 12px 34px rgba(11,31,58,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;overflow-x:hidden;font-size:16px}
+    body.menu-open{overflow:hidden}img{max-width:100%;display:block}a{color:inherit}button,input,select,textarea{font:inherit}button,a{touch-action:manipulation}
+    .container{width:min(1120px,calc(100% - 32px));margin-inline:auto}.skip-link{position:absolute;left:8px;top:-50px;z-index:1000;background:white;padding:10px 14px}.skip-link:focus{top:8px}
+    .nav{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid rgba(11,31,58,.08);box-shadow:0 4px 18px rgba(11,31,58,.05)}
+    .nav-inner{height:68px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;flex-shrink:0;text-decoration:none}.brand-logo{display:block;width:auto;height:44px;max-width:180px;object-fit:contain}
+    .hero-logo{display:block;width:auto;max-width:320px;height:auto;object-fit:contain;margin:0 0 16px}.footer-logo{display:block;width:auto;height:44px;max-width:220px;object-fit:contain;filter:brightness(0) invert(1)}
+    .nav-actions{display:flex;align-items:center;gap:8px}.lang-switch{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}.lang-switch button{min-width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:var(--navy);font-weight:700;cursor:pointer}.lang-switch button.active{background:var(--navy);color:white}
+    .menu-btn{display:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--navy);font-size:24px}.nav-links{display:flex;align-items:center;gap:20px}.nav-links a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:600;font-size:14px}.nav-links a:hover,.nav-links a:focus-visible{text-decoration:underline;text-decoration-color:var(--gold)}.nav-apply{min-height:42px;padding:9px 18px;background:var(--gold);color:var(--navy);border-radius:9px;text-decoration:none;font-weight:800}
+    .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:999px;padding:11px 22px;text-decoration:none;font-weight:700;cursor:pointer;transition:transform .18s,box-shadow .18s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--gold);color:var(--navy);box-shadow:0 8px 18px rgba(217,164,65,.22)}.btn-secondary{background:white;color:var(--navy);border-color:var(--navy)}
+    section{scroll-margin-top:76px}.hero{position:relative;min-height:540px;padding:36px 0 104px;background-image:linear-gradient(90deg,rgba(11,31,58,.88) 0%,rgba(11,31,58,.68) 48%,rgba(11,31,58,.42) 100%),url("assets/hero-university-students.jpeg");background-size:cover;background-position:left 42%;color:white;overflow:hidden}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:48px;min-height:400px}.hero h1{margin:0 0 14px;font:700 clamp(42px,7vw,68px)/1.04 Poppins,sans-serif;letter-spacing:-2px}.hero h1 span{color:var(--gold)}.hero-benefit{max-width:540px;margin:0 0 26px;color:#F1F4F8;font-size:clamp(18px,2.2vw,21px)}.hero-actions{display:flex;flex-wrap:wrap;gap:14px}.hero-actions .btn-secondary{background:transparent;color:white;border-color:white}.hero-card{width:min(100%,390px);justify-self:end;background:white;color:var(--navy);border:2px solid var(--gold);border-radius:22px;padding:22px 24px;box-shadow:0 18px 42px rgba(0,0,0,.20)}.hero-card .mini-label{display:block;margin-bottom:4px;color:#A97A1D;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.hero-card h2{font:700 23px/1.25 Poppins,sans-serif;margin:8px 0 14px}.check-list{list-style:none;margin:0;padding:0}.check-list li{position:relative;padding:8px 0 8px 34px}.check-list li:before{content:"✓";position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--navy);font-size:13px;font-weight:800}.hero-actions .btn-primary{background:var(--gold);color:var(--navy)}.hero-wave{position:absolute;z-index:2;left:0;bottom:-1px;width:100%;height:78px;pointer-events:none}.hero-wave svg{display:block;width:100%;height:100%}
+    .section{padding:72px 0}.section-title{text-align:center;max-width:680px;margin:0 auto 38px}.section-title .eyebrow{color:var(--red);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.12em}.section-title h2{margin:6px 0 10px;font:700 clamp(30px,5vw,42px)/1.15 Poppins,sans-serif;color:var(--navy)}.section-title p{margin:0;color:var(--muted)}
+    .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 5px 18px rgba(11,31,58,.04)}.step-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.step-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#F2F4F7;color:var(--navy);font-size:22px}.step-num{color:var(--gold);font-weight:800}.step h3{margin:0 0 6px;font:700 17px Poppins,sans-serif;color:var(--navy)}.step p{margin:0;color:var(--muted);font-size:14px}
+    .cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.package{position:relative;background:white;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column}.package.featured{border:2px solid var(--gold)}.package-badge{position:absolute;right:14px;top:-13px;background:var(--gold);color:var(--navy);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800}.package h3{margin:0;font:700 21px Poppins,sans-serif;color:var(--navy)}.price{margin:8px 0 18px;font-weight:800;color:var(--red)}.package ul{list-style:none;padding:0;margin:0 0 20px}.package li{padding:7px 0;border-bottom:1px solid #EEF1F4;font-size:14px}.package li.included:before{content:"✓ ";color:#1C7C43;font-weight:800}.package li.excluded{color:var(--muted)}.package li.excluded:before{content:"— ";}.package .btn{margin-top:auto}.notice{text-align:center;margin:24px 0 0;padding:12px;border-radius:10px;background:#FFF5E5;color:#694A13;font-size:14px}
+    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:white}.cost-table{width:100%;border-collapse:collapse;min-width:620px}.cost-table th,.cost-table td{text-align:left;padding:15px 18px;border-bottom:1px solid var(--line)}.cost-table th{background:var(--navy);color:white}.cost-table tr:last-child td{border-bottom:0}
+    .scholarship-banner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;padding:28px;border-radius:16px;background:var(--navy);color:white}.scholarship-banner h3{margin:0 0 6px;font:700 22px Poppins,sans-serif}.scholarship-banner p{margin:0;color:#DDE6F2}.scholarship-banner .btn{background:var(--gold);color:var(--navy)}
+    .stories-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.story{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.story-avatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#E9EFF6;color:var(--navy);font-weight:800}.story h3{margin:14px 0 4px;font:700 17px Poppins,sans-serif;color:var(--navy)}.story p{margin:0;color:var(--muted);font-size:14px}.story-status{display:inline-block;margin-top:12px;color:var(--red);font-size:12px;font-weight:800}
+    .faq-list{max-width:820px;margin:0 auto}.faq-item{border-bottom:1px solid var(--line)}.faq-item summary{min-height:58px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:700;color:var(--navy);list-style:none}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content+"+"}.faq-item summary:after{content:"+";font-size:24px;color:var(--red)}.faq-item[open] summary:after{content:"−"}.faq-item p{margin:0;padding:0 28px 18px 0;color:var(--muted)}
+    .application-section{background:#EEF2F6}.form-wrap{max-width:820px;margin:auto;background:white;border-radius:18px;padding:32px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column}.field.full{grid-column:1/-1}.field label{margin-bottom:6px;font-weight:700;font-size:14px}.field input,.field select,.field textarea{width:100%;min-height:48px;border:1px solid #CBD5E1;border-radius:9px;background:white;color:var(--ink);padding:10px 12px;font-size:16px}.field textarea{min-height:100px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(217,164,65,.28);border-color:var(--gold)}.form-submit{width:100%;margin-top:18px}.privacy-line{text-align:center;margin:14px 0 0;color:var(--muted);font-size:13px}.success{display:none;text-align:center;border:1px solid #BBDCC5;background:#F1FBF4;border-radius:14px;padding:18px;margin-top:16px}.success strong{display:block;color:#166534;margin-bottom:6px}
+    .about-grid{display:grid;grid-template-columns:320px 1fr;gap:38px;align-items:center}.founder-placeholder{aspect-ratio:1/1;border-radius:18px;border:2px dashed #B9C5D3;background:#EEF2F6;display:grid;place-items:center;text-align:center;color:var(--muted);padding:24px}.founder-placeholder span{font-size:42px}.about-copy h3{margin:0 0 8px;font:700 25px Poppins,sans-serif;color:var(--navy)}.about-copy p{color:var(--muted)}.details-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}.detail{padding:12px;border-radius:10px;background:white;border:1px solid var(--line);font-size:14px}.detail strong{display:block;color:var(--navy)}
+    .contact{background:var(--navy);color:white}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}.contact h2{margin:0 0 10px;font:700 clamp(28px,5vw,40px) Poppins,sans-serif}.contact-list{display:grid;gap:8px}.contact-list a{min-height:44px;display:flex;align-items:center;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.12)}.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.socials a{min-width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.25);border-radius:9px;text-decoration:none}
+    footer{background:#07172B;color:#C8D2DF}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px;padding:36px 0}.footer-grid h3{color:white;margin:0 0 10px}.footer-links{display:grid;gap:6px}.footer-links a{min-height:44px;display:flex;align-items:center;text-decoration:none}.copyright{border-top:1px solid rgba(255,255,255,.1);padding:16px 0;font-size:13px}.float-wa{position:fixed;right:18px;bottom:18px;z-index:90;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25D366;color:white;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.22);font-size:13px;font-weight:800}
+    .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}@media(max-width:900px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 16px 18px}.nav-links.open{display:grid}.nav-links a{border-bottom:1px solid var(--line)}.nav-apply{display:flex;align-items:center}.menu-btn{display:grid;place-items:center}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-card{justify-self:start;max-width:560px}.hero-grid{padding-bottom:20px}.steps-grid,.cards-grid,.stories-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.container{width:min(100% - 24px,1120px)}.nav-inner{height:62px}.nav-links{top:62px}.nav-actions{gap:4px}.lang-switch button{min-width:44px;width:44px;height:44px}.menu-btn{width:44px}.nav-links{gap:8px}.nav-apply{justify-content:center}.section{padding:52px 0}.hero{min-height:auto;padding:28px 0 92px;background-image:linear-gradient(180deg,rgba(11,31,58,.82) 0%,rgba(11,31,58,.72) 58%,rgba(11,31,58,.66) 100%),url("assets/hero-university-students.jpeg");background-position:left 28%}.hero-logo{max-width:min(320px,100%);margin-bottom:14px}.hero h1{font-size:42px}.hero-grid{gap:24px;min-height:0}.hero-actions{display:grid}.hero-actions .btn{width:100%}.hero-card{padding:20px}.hero-wave{height:55px}.steps-grid,.cards-grid,.stories-grid{grid-template-columns:1fr}.scholarship-banner{grid-template-columns:1fr}.scholarship-banner .btn{width:100%}.form-wrap{padding:20px 16px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.details-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.about-grid{gap:22px}.founder-placeholder{max-width:260px}.cost-table th,.cost-table td{padding:12px}.float-wa{right:12px;bottom:12px;width:54px;height:54px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <nav class="nav" aria-label="Main navigation" data-i18n-aria-label="navAria">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="HAYAAN home"><img class="brand-logo" src="assets/logo.jpeg" alt="HAYAAN"></a>
+      <div class="nav-actions">
+        <div class="lang-switch" aria-label="Language" data-i18n-aria-label="langAria">
+          <button type="button" class="active" data-lang="so" aria-pressed="true">SO</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-i18n-aria-label="menuOpen">☰</button>
+      </div>
+      <div class="nav-links" id="nav-links">
+        <a href="#how" data-i18n="navHow">How it works</a>
+        <a href="#packages" data-i18n="navPackages">Packages</a>
+        <a href="#cost" data-i18n="navCost">Costs</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="#apply" data-i18n="navApply">Apply</a>
+        <a class="nav-apply" href="#apply" data-i18n="applyNow">Apply Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <img class="hero-logo" src="assets/logo.jpeg" alt="HAYAAN — Study in Türkiye">
+          <h1 data-i18n="heroTitle">Study in <span>Türkiye</span></h1>
+          <p class="hero-benefit" data-i18n="heroBenefit">A clear, honest path from Somalia to your university in Türkiye.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary wa-link" href="#" data-i18n="freeConsult">Free consultation</a>
+            <a class="btn btn-secondary" href="#how" data-i18n="seeHow">See how it works</a>
+          </div>
+        </div>
+        <aside class="hero-card reveal">
+          <div class="mini-label" data-i18n="heroCardLabel">Guidance you can understand</div>
+          <h2 data-i18n="heroCardTitle">Every step, clearly explained</h2>
+          <ul class="check-list">
+            <li data-i18n="heroPoint1">Choose the right university and department</li>
+            <li data-i18n="heroPoint2">Prepare documents correctly</li>
+            <li data-i18n="heroPoint3">Get help with applications and arrival</li>
+          </ul>
+        </aside>
+      </div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1200 100" preserveAspectRatio="none">
+          <path fill="#D9A441" d="M0 16C210 23 385 56 592 67c242 13 425-15 608-67v100H0z"/>
+          <path fill="#0B1F3A" d="M0 28c210 7 385 40 592 51 242 13 425-15 608-67v88H0z"/>
+        </svg>
+      </div>
+    </header>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-title reveal"><div class="eyebrow" data-i18n="howEyebrow">Simple process</div><h2 data-i18n="howTitle">How it works</h2><p data-i18n="howIntro">We guide you through one step at a time.</p></div>
+        <div class="steps-grid">
+          <article class="step reveal"><div class="step-top"><div class="step-icon" aria-hidden="true">💬</div><div class="step-num">01</div></div><h3 data-i18n="step1Title">Free consultation</h3><p data-i18n="step1Text">We listen to your goals, documents and budget.</p></article>
+          <article class="step reveal"><div class="step-top"><div class="step-icon" aria-hidden="true">🎓</div><div class="step-num">02</div></div><h3 data-i18n="step2Title">University & department</h3><p data-i18n="step2Text">Find options that match your grades and interests.</p></article>
+          <article class="step reveal"><div class="step-top"><div class="step-icon" aria-hidden="true">📄</div><div class="step-num">03</div></div><h3 data-i18n="step3Title">Prepare documents</h3><p data-i18n="step3Text">Make a checklist and prepare your documents.</p></article>
+          <article class="step reveal"><div class="step-top"><div class="step-icon" aria-hidden="true">📝</div><div class="step-num">04</div></div><h3 data-i18n="step4Title">Submit applications</h3><p data-i18n="step4Text">Complete applications and track important dates.</p></article>
+          <article class="step reveal"><div class="step-top"><div class="step-icon" aria-hidden="true">✉️</div><div class="step-num">05</div></div><h3 data-i18n="step5Title">Admission letter</h3><p data-i18n="step5Text">Prepare and submit documents for the admission process.</p></article>
+          <article class="step reveal"><div class="step-top"><div class="step-icon" aria-hidden="true">🏠</div><div class="step-num">06</div></div><h3 data-i18n="step6Title">Arrival & settling in</h3><p data-i18n="step6Text">Get guidance for travel, housing and your first weeks.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages" style="background:white">
+      <div class="container">
+        <div class="section-title reveal"><div class="eyebrow" data-i18n="pkgEyebrow">Choose support</div><h2 data-i18n="pkgTitle">Services & packages</h2><p data-i18n="pkgIntro">Clear options. A separate consultancy fee; university payments go directly to the university.</p></div>
+        <div class="cards-grid">
+          <article class="package reveal"><h3 data-i18n="basicTitle">Basic</h3><div class="price" data-i18n="basicPrice">[PAKET FİYATI]</div><ul><li class="included" data-i18n="basicIn1">Application support</li><li class="excluded" data-i18n="basicOut1">No document preparation</li><li class="excluded" data-i18n="basicOut2">No visa or arrival support</li></ul><a class="btn btn-secondary wa-link" href="#" data-i18n="askPackage">Ask about this package</a></article>
+          <article class="package featured reveal"><span class="package-badge" data-i18n="popular">Popular</span><h3 data-i18n="standardTitle">Standard</h3><div class="price" data-i18n="standardPrice">$300 USD</div><ul><li class="included" data-i18n="standardIn1">Admission letter support</li><li class="included" data-i18n="standardIn2">Document preparation</li><li class="excluded" data-i18n="standardOut1">No airport pickup or settling-in service</li></ul><a class="btn btn-primary package-pay" href="#" data-i18n="payStandard">$300 USD Pay Now</a></article>
+          <article class="package reveal"><h3 data-i18n="fullTitle">Full support</h3><div class="price" data-i18n="fullPrice">[PAKET FİYATI]</div><ul><li class="included" data-i18n="fullIn1">Application and document support</li><li class="included" data-i18n="fullIn3">Arrival and settling-in guidance</li><li class="included" data-i18n="fullIn4">University registration guidance</li></ul><a class="btn btn-secondary wa-link" href="#" data-i18n="askPackage">Ask about this package</a></article>
+        </div>
+        <p class="notice" data-i18n="admissionNotice">Universities make the final admission decision.</p>
+      </div>
+    </section>
+
+    <section class="section" id="cost">
+      <div class="container">
+        <div class="section-title reveal"><div class="eyebrow" data-i18n="costEyebrow">Plan your budget</div><h2 data-i18n="costTitle">Cost guide</h2><p data-i18n="costIntro">Use these placeholders to prepare a personal budget.</p></div>
+        <div class="table-wrap reveal"><table class="cost-table"><thead><tr><th data-i18n="costItem">Expense</th><th data-i18n="costEstimate">Estimated amount</th><th data-i18n="costNote">Note</th></tr></thead><tbody><tr><td data-i18n="tuition">Tuition</td><td>[ÜCRET]</td><td data-i18n="tuitionNote">Varies by university and programme</td></tr><tr><td data-i18n="housing">Dormitory or rent</td><td>[AYLIK ÜCRET]</td><td data-i18n="housingNote">Location and room type affect price</td></tr><tr><td data-i18n="food">Food</td><td>[AYLIK ÜCRET]</td><td data-i18n="foodNote">Estimate</td></tr><tr><td data-i18n="transport">Transport</td><td>[AYLIK ÜCRET]</td><td data-i18n="transportNote">Estimate</td></tr><tr><td data-i18n="monthly">Estimated monthly total</td><td>$150-$350 USD</td><td data-i18n="monthlyNote">Excludes one-time travel or visa costs</td></tr></tbody></table></div>
+        <p class="notice" data-i18n="costNotice">Figures are estimates and can change.</p>
+      </div>
+    </section>
+
+    <section class="section" id="scholarships" style="background:white">
+      <div class="container"><div class="scholarship-banner reveal"><div><h3 data-i18n="scholarTitle">Scholarships</h3><p data-i18n="scholarText">Learn about real opportunities such as Türkiye Scholarships. Check dates and requirements on the official website.</p><p style="margin-top:8px;font-weight:700" data-i18n="scholarFee">Official scholarship applications are free. We only help with preparing your application.</p></div><a class="btn" href="https://turkiyeburslari.gov.tr" target="_blank" rel="noopener noreferrer" data-i18n="officialLink">Official application</a></div></div>
+    </section>
+
+    <section class="section" id="stories">
+      <div class="container">
+        <div class="section-title reveal"><div class="eyebrow" data-i18n="storiesEyebrow">Student stories</div><h2 data-i18n="storiesTitle">Our community</h2><p data-i18n="storiesIntro">Real stories will be added here when approved by students.</p></div>
+        <div class="stories-grid"><article class="story reveal"><div class="story-avatar">1</div><h3>[Öğrenci adı]</h3><p>[Bölüm], [Üniversite]</p><span class="story-status" data-i18n="placeholderText">Story placeholder</span></article><article class="story reveal"><div class="story-avatar">2</div><h3>[Öğrenci adı]</h3><p>[Bölüm], [Üniversite]</p><span class="story-status" data-i18n="placeholderText">Story placeholder</span></article><article class="story reveal"><div class="story-avatar">3</div><h3>[Öğrenci adı]</h3><p>[Bölüm], [Üniversite]</p><span class="story-status" data-i18n="placeholderText">Story placeholder</span></article></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" style="background:white">
+      <div class="container"><div class="section-title reveal"><div class="eyebrow" data-i18n="faqEyebrow">Quick answers</div><h2 data-i18n="faqTitle">Frequently asked questions</h2></div><div class="faq-list">
+        <details class="faq-item reveal"><summary data-i18n="q1">What do I need to apply?</summary><p data-i18n="a1">Requirements depend on the university and level. Usually a passport, certificates, transcripts and language documents may be needed. Check the official university source for final details.</p></details>
+        <details class="faq-item reveal"><summary data-i18n="q2">Who makes the final admission decision?</summary><p data-i18n="a2">The university makes the final admission decision. We prepare and organize your application as clearly as possible.</p></details>
+        <details class="faq-item reveal"><summary data-i18n="q3">How does the visa process work?</summary><p data-i18n="a3">After admission, follow the Turkish consulate or embassy instructions in your country. Always confirm the latest rules from official sources.</p></details>
+        <details class="faq-item reveal"><summary data-i18n="q4">How much money should I prepare?</summary><p data-i18n="a4">Costs vary. Use our cost guide and ask universities for current tuition and dormitory fees. Keep money for travel and one-time documents.</p></details>
+        <details class="faq-item reveal"><summary data-i18n="q5">Can you help me find a dormitory or apartment?</summary><p data-i18n="a5">Full support can include guidance on housing options. We do not promise availability or control third-party rental terms.</p></details>
+        <details class="faq-item reveal"><summary data-i18n="q6">Do I need Turkish or English?</summary><p data-i18n="a6">It depends on the programme. Some require Turkish, some English, and many ask for language certificates. Confirm requirements on the university website.</p></details>
+        <details class="faq-item reveal"><summary data-i18n="q7">Is Türkiye safe for my family and me?</summary><p data-i18n="a7">Safety differs by city and situation. Review official travel advice and university information, and plan in advance for accommodation and insurance.</p></details>
+        <details class="faq-item reveal"><summary data-i18n="q8">Can my family pay for services and university fees?</summary><p data-i18n="a8">A family member or sponsor may organize payment. Consultancy fees are separate. Tuition and university payments go directly to the university.</p></details>
+        <p class="notice" data-i18n="faqSource">For current requirements and deadlines, always check the official university or government source.</p>
+      </div></div>
+    </section>
+
+    <section class="section application-section" id="apply">
+      <div class="container">
+        <div class="section-title reveal"><div class="eyebrow" data-i18n="applyEyebrow">Start here</div><h2 data-i18n="applyTitle">Free application consultation</h2><p data-i18n="applyIntro">Share a few details. We will prepare a WhatsApp message for you.</p></div>
+        <div class="form-wrap reveal">
+          <form id="application-form" novalidate>
+            <div class="form-grid">
+              <div class="field"><label for="fullName" data-i18n="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" required></div>
+              <div class="field"><label for="country" data-i18n="country">Country</label><input id="country" name="country" autocomplete="country-name" required></div>
+              <div class="field"><label for="whatsapp" data-i18n="whatsapp">WhatsApp number</label><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" required></div>
+              <div class="field"><label for="email" data-i18n="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+              <div class="field"><label for="school" data-i18n="school">Last school completed</label><input id="school" name="school" required></div>
+              <div class="field"><label for="gpa" data-i18n="gpa">Grade average</label><input id="gpa" name="gpa" required></div>
+              <div class="field"><label for="department" data-i18n="department">Interested department</label><select id="department" name="department" required><option value="" data-i18n="choose">Choose</option><option value="Medicine" data-i18n="deptMedicine">Medicine</option><option value="Engineering" data-i18n="deptEngineering">Engineering</option><option value="Business" data-i18n="deptBusiness">Business</option><option value="Computer Science" data-i18n="deptComputerScience">Computer Science</option><option value="Law" data-i18n="deptLaw">Law</option><option value="Other" data-i18n="deptOther">Other</option></select></div>
+              <div class="field"><label for="language" data-i18n="studyLanguage">Target study language</label><select id="language" name="language" required><option value="" data-i18n="choose">Choose</option><option value="English" data-i18n="languageEnglish">English</option><option value="Turkish" data-i18n="languageTurkish">Turkish</option><option value="Not sure" data-i18n="notSure">Not sure</option></select></div>
+              <div class="field full"><label for="start" data-i18n="startPeriod">Starting period</label><select id="start" name="start" required><option value="" data-i18n="choose">Choose</option><option value="Fall [YEAR]" data-i18n="fallTerm">Fall [YEAR]</option><option value="Spring [YEAR]" data-i18n="springTerm">Spring [YEAR]</option><option value="Not sure" data-i18n="notSure">Not sure</option></select></div>
+              <div class="field full"><label for="notes" data-i18n="notes">Notes</label><textarea id="notes" name="notes" data-i18n-placeholder="notesPlaceholder" placeholder="Any questions or extra information"></textarea></div>
+            </div>
+            <button class="btn btn-primary form-submit" type="submit" data-i18n="sendWhatsApp">Send via WhatsApp</button>
+            <p class="privacy-line" data-i18n="privacyLine">We only use your information to help with your application.</p>
+          </form>
+          <div class="success" id="form-success" role="status" aria-live="polite"><strong data-i18n="successTitle">Your WhatsApp message is ready</strong><span id="success-summary"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="founder-placeholder reveal"><div><span aria-hidden="true">📷</span><div>[Kurucu fotoğrafı]</div></div></div>
+        <div class="about-copy reveal"><h3 data-i18n="aboutTitle">About HAYAAN</h3><p data-i18n="aboutStory">I live in Türkiye and went through this process myself. I started HAYAAN to give Somali students clear, honest help without confusing promises.</p><p><strong data-i18n="transparency">Transparency:</strong> <span data-i18n="transparencyText">Admission decisions belong to universities. Consultancy fees are separate from all university payments.</span></p><div class="details-grid"><div class="detail"><strong data-i18n="companyLabel">Company</strong><span class="config-brand">HAYAAN</span></div><div class="detail"><strong data-i18n="addressLabel">Address</strong><span class="config-address">[...]</span></div><div class="detail"><strong data-i18n="emailLabel">Email</strong><a class="config-email" href="mailto:abdirahmankhaliif969@gmail.com">abdirahmankhaliif969@gmail.com</a></div><div class="detail"><strong data-i18n="phoneLabel">Phone</strong><a class="config-phone" href="tel:+905526791889">+905526791889</a></div><div class="detail"><strong data-i18n="hoursLabel">Working hours</strong><span>7/24</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid"><div><div class="eyebrow" style="color:var(--gold)" data-i18n="contactEyebrow">Contact</div><h2 data-i18n="contactTitle">Talk to HAYAAN</h2><p data-i18n="contactIntro">Ask questions before you apply.</p></div><div><div class="contact-list"><a class="wa-link" href="#"><span data-i18n="whatsapp">WhatsApp</span>: <span class="config-whatsapp">&nbsp;905526791889</span></a><a class="config-phone-link" href="tel:+905526791889"><span data-i18n="phoneLabel">Phone</span>: <span class="config-phone">+905526791889</span></a><a class="config-email-link" href="mailto:abdirahmankhaliif969@gmail.com"><span data-i18n="emailLabel">Email</span>: <span class="config-email">abdirahmankhaliif969@gmail.com</span></a></div><div class="socials"><a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-social="instagram">IG</a><a href="#" target="_blank" rel="noopener noreferrer" aria-label="TikTok" data-social="tiktok">TK</a><a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook" data-social="facebook">FB</a></div></div></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-grid"><div><img class="footer-logo" src="assets/logo.jpeg" alt="HAYAAN"><p data-i18n="footerTag">Your path to studying in Türkiye</p></div><div><h3 data-i18n="quickLinks">Quick links</h3><div class="footer-links"><a href="#how" data-i18n="navHow">How it works</a><a href="#packages" data-i18n="navPackages">Packages</a><a href="#apply" data-i18n="navApply">Apply</a></div></div><div><h3 data-i18n="legal">Legal</h3><div class="footer-links"><button type="button" style="border:0;background:none;color:inherit;text-align:left;padding:0;min-height:44px;cursor:pointer" data-i18n="privacy" data-legal="privacy">Privacy</button><button type="button" style="border:0;background:none;color:inherit;text-align:left;padding:0;min-height:44px;cursor:pointer" data-i18n="terms" data-legal="terms">Terms</button></div></div></div><div class="container copyright">© <span id="year"></span> <span class="config-brand">HAYAAN</span>. <span data-i18n="rights">All rights reserved.</span></div></footer>
+  <a class="float-wa wa-link" href="#" aria-label="Contact hayyaan on WhatsApp" data-i18n-aria-label="waLabel">WhatsApp</a>
+
+  <script>
+    // CONFIG — update all contact values here
+    const CONFIG = {
+      brandName: "HAYAAN",
+      whatsapp: "905526791889",
+      phone: "+905526791889",
+      email: "abdirahmankhaliif969@gmail.com",
+      address: "[...]",
+      paymentUrl: "[ÖDEME BAĞLANTISI]",
+      socials: {
+        instagram: "[Instagram linki]",
+        tiktok: "[TikTok linki]",
+        facebook: "[Facebook linki]"
+      }
+    };
+
+    const translations = {
+      en: {
+        skip:"Skip to content",navAria:"Main navigation",langAria:"Language",navHow:"How it works",navPackages:"Packages",navCost:"Costs",navFaq:"FAQ",navApply:"Apply",applyNow:"Apply Now",popular:"Popular",menuOpen:"Open menu",menuClose:"Close menu",waLabel:"Contact HAYAAN on WhatsApp",
+        heroTitle:"Study in <span>Türkiye</span>",heroBenefit:"A clear, honest path from Somalia to your university in Türkiye.",freeConsult:"Free consultation",seeHow:"See how it works",
+        heroCardLabel:"Guidance you can understand",heroCardTitle:"Every step, clearly explained",heroPoint1:"Choose the right university and department",heroPoint2:"Prepare documents correctly",heroPoint3:"Get help with applications and arrival",
+        howEyebrow:"Simple process",howTitle:"How it works",howIntro:"We guide you through one step at a time.",step1Title:"Free consultation",step1Text:"We listen to your goals, documents and budget.",step2Title:"University & department",step2Text:"Find options that match your grades and interests.",step3Title:"Prepare documents",step3Text:"Make a checklist and prepare your documents.",step4Title:"Submit applications",step4Text:"Complete applications and track important dates.",step5Title:"Admission letter",step5Text:"Prepare and submit documents for the admission process.",step6Title:"Arrival & settling in",step6Text:"Get guidance for travel, housing and your first weeks.",
+        pkgEyebrow:"Choose support",pkgTitle:"Services & packages",pkgIntro:"Clear options. A separate consultancy fee; university payments go directly to the university.",basicTitle:"Basic",basicPrice:"[PAKET FİYATI]",basicIn1:"Application support",basicOut1:"No document preparation",basicOut2:"No visa or arrival support",standardTitle:"Standard",standardPrice:"$300 USD",standardIn1:"Admission letter support",standardIn2:"Document preparation",standardOut1:"No airport pickup or settling-in service",fullTitle:"Full support",fullPrice:"[PAKET FİYATI]",fullIn1:"Application and document support",fullIn3:"Arrival and settling-in guidance",fullIn4:"University registration guidance",askPackage:"Ask about this package",payStandard:"Pay $300 USD",admissionNotice:"Universities make the final admission decision.",popular:"Popular",
+        costEyebrow:"Plan your budget",costTitle:"Cost guide",costIntro:"Use these placeholders to prepare a personal budget.",costItem:"Expense",costEstimate:"Estimated amount",costNote:"Note",tuition:"Tuition",tuitionNote:"Varies by university and programme",housing:"Dormitory or rent",housingNote:"Location and room type affect price",food:"Food",foodNote:"Estimate",transport:"Transport",transportNote:"Estimate",monthly:"Estimated monthly total",monthlyNote:"Excludes one-time travel or visa costs",costNotice:"Figures are estimates and can change.",
+        scholarTitle:"Scholarships",scholarText:"Learn about real opportunities such as Türkiye Scholarships. Check dates and requirements on the official website.",scholarFee:"Official scholarship applications are free. We only help with preparing your application.",officialLink:"Official application",
+        storiesEyebrow:"Student stories",storiesTitle:"Our community",storiesIntro:"Real stories will be added here when approved by students.",placeholderText:"Story placeholder",
+        faqEyebrow:"Quick answers",faqTitle:"Frequently asked questions",faqSource:"For current requirements and deadlines, always check the official university or government source.",q1:"What do I need to apply?",a1:"Requirements depend on the university and level. Usually a passport, certificates, transcripts and language documents may be needed. Check the official university source for final details.",q2:"Who makes the final admission decision?",a2:"The university makes the final admission decision. We organize and prepare your application as clearly as possible.",q3:"How does the visa process work?",a3:"After admission, follow the Turkish consulate or embassy instructions in your country. Always confirm the latest rules from official sources.",q4:"How much money should I prepare?",a4:"Costs vary. Use our cost guide and ask universities for current tuition and dormitory fees. Keep money for travel and one-time documents.",q5:"Can you help me find a dormitory or apartment?",a5:"Full support can include guidance on housing options. We do not promise availability or control third-party rental terms.",q6:"Do I need Turkish or English?",a6:"It depends on the programme. Some require Turkish, some English, and many ask for language certificates. Confirm requirements on the university website.",q7:"Is Türkiye safe for my family and me?",a7:"Safety differs by city and situation. Review official travel advice and university information, and plan in advance for accommodation and insurance.",q8:"Can my family pay for services and university fees?",a8:"A family member or sponsor may organize payment. Consultancy fees are separate. Tuition and university payments go directly to the university.",
+        applyEyebrow:"Start here",applyTitle:"Free application consultation",applyIntro:"Share a few details. We will prepare a WhatsApp message for you.",fullName:"Full name",country:"Country",whatsapp:"WhatsApp number",email:"Email (optional)",school:"Last school completed",gpa:"Grade average",department:"Interested department",studyLanguage:"Target study language",startPeriod:"Starting period",notes:"Notes",notesPlaceholder:"Any questions or extra information",choose:"Choose",deptMedicine:"Medicine",deptEngineering:"Engineering",deptBusiness:"Business",deptComputerScience:"Computer Science",deptLaw:"Law",deptOther:"Other",languageEnglish:"English",languageTurkish:"Turkish",notSure:"Not sure",fallTerm:"Fall [YEAR]",springTerm:"Spring [YEAR]",sendWhatsApp:"Send via WhatsApp",privacyLine:"We only use your information to help with your application.",successTitle:"Your WhatsApp message is ready",
+        aboutTitle:"About HAYAAN",aboutStory:"I live in Türkiye and went through this process myself. I started HAYAAN to give Somali students clear, honest help without confusing promises.",transparency:"Transparency:",transparencyText:"Admission decisions belong to universities. Consultancy fees are separate from all university payments.",companyLabel:"Company",addressLabel:"Address",emailLabel:"Email",phoneLabel:"Phone",hoursLabel:"Working hours",
+        contactEyebrow:"Contact",contactTitle:"Talk to HAYAAN",contactIntro:"Ask questions before you apply.",quickLinks:"Quick links",legal:"Legal",privacy:"Privacy",privacyText:"We only use your information to help with your application.",terms:"Terms",termsText:"Universities make admission decisions. Consultancy fees are separate from university payments.",footerTag:"Your path to studying in Türkiye",rights:"All rights reserved."
+      },
+      so: {
+        skip:"U gudub nuxurka",navAria:"Navigation-ka weyn",langAria:"Luuqadda",navHow:"Sidee ayey u shaqeysaa",navPackages:"Xirmooyinka",navCost:"Kharashaadka",navFaq:"Su'aalaha",navApply:"Codso",applyNow:"Hadda codso",popular:"Caanka ah",menuOpen:"Fur liiska",menuClose:"Xir liiska",waLabel:"HAYAAN WhatsApp ku la hadal",
+        heroTitle:"Wax ka baro <span>Turkiga</span>",heroBenefit:"Jid cad oo daacad ah oo laga bilaabo Soomaaliya ilaa jaamacaddaada Turkiga.",freeConsult:"La-talin bilaash ah",seeHow:"Eeg sida ay u shaqeyso",
+        heroCardLabel:"Tilmaamo si fudud loo fahmi karo",heroCardTitle:"Tallaabo kasta si cad",heroPoint1:"Dooro jaamacadda iyo qeybta saxda ah",heroPoint2:"Diyaari dukumentiyada si sax ah",heroPoint3:"Ka caawiyo codsiga iyo imaanshaha",
+        howEyebrow:"Hab fudud",howTitle:"Sidee ayey u shaqeysaa",howIntro:"Waxaan ku dhex hagaynaa tallaabo tallaabo.",step1Title:"La-talin bilaash ah",step1Text:"Waxaan dhageysanaa hadafyadaada, dukumentiyada iyo miisaaniyadda.",step2Title:"Jaamacadda & qaybta",step2Text:"Hel xulasho ku habboon dhibcaha iyo danahaaga.",step3Title:"Diyaarso dukumentiyada",step3Text:"Samee liis hubin ah oo diyaari dukumentiyadaada.",step4Title:"Gudbi codsiyada",step4Text:"Dhammeystir codsiyada oo la soco taariikhaha muhiimka ah.",step5Title:"Warqadda ogolaanshaha",step5Text:"Diyaari oo gudbi dukumentiyada habka ogolaanshaha.",step6Title:"Imaansho & deggenaan",step6Text:"Hel tilmaamo safarka, hoyga iyo toddobaadyada ugu horreeya.",
+        pkgEyebrow:"Dooro caawimaad",pkgTitle:"Adeegyada & xirmooyinka",pkgIntro:"Xulasho cad. Lacag la-talin gaar ah; lacagaha jaamacadda si toos ah ayay uga dhigaan jaamacadda.",basicTitle:"Aasaasiga",basicPrice:"[QIIMAHA XIRMOODA]",basicIn1:"Taageero codsi",basicOut1:"Ma jiro diyaarin dukumenti",basicOut2:"Ma jiro taageero fiiso ama imaansho",standardTitle:"Heerka dhexe",standardPrice:"$300 USD",standardIn1:"Taageero warqadda ogolaanshaha",standardIn2:"Diyaarinta dukumentiyada",standardOut1:"Ma jiro soo dhoweyn garoon ama adeeg deggenaan",fullTitle:"Taageero dhammeystiran",fullPrice:"[QIIMAHA XIRMOODA]",fullIn1:"Taageero codsi iyo dukumenti",fullIn3:"Tilmaamo imaansho iyo deggenaan",fullIn4:"Tilmaamo isdiiwaangelinta jaamacadda",askPackage:"Weeydiiso xirmadan",payStandard:"Bixi $300 USD",admissionNotice:"Jaamacadaha ayaa go'aanka ugu dambeeya ee ogolaanshaha gaaraya.",popular:"Caanka ah",
+        costEyebrow:"Qorshee miisaaniyaddaada",costTitle:"Tusaha kharashaadka",costIntro:"Isticmaal meelahan placeholder si aad miisaaniyad shakhsi ah u diyaarisid.",costItem:"Kharash",costEstimate:"Qiimaha la qiyaasay",costNote:"Xusuusin",tuition:"Kharashka waxbarashada",tuitionNote:"Way ka duwanaanaysaa jaamacadda iyo koorsada",housing:"Hoy ama kirada",housingNote:"Goobta iyo nooca qolka ayaa saameeya qiimaha",food:"Cunto",foodNote:"Qiyaas",transport:"Gaadiid",transportNote:"Qiyaas",monthly:"Wadar bishii la qiyaasay",monthlyNote:"Kuma jiraan kharashka hal mar ee safarka ama fiisaha",costNotice:"Tiradaadu waa qiyaas waxaana isbeddeli kara.",
+        scholarTitle:"Deeqaha waxbarasho",scholarText:"Baro fursadaha dhabta ah sida Türkiye Scholarships. Eeg taariikhaha iyo shuruudaha bogga rasmiga ah.",scholarFee:"Codsiga rasmiga ah ee deeqda waa bilaash. Waxaan caawinaa kaliya diyaarinta codsigaaga.",officialLink:"Codsi rasmi ah",
+        storiesEyebrow:"Sheekooyinka ardayda",storiesTitle:"Bulshadeena",storiesIntro:"Sheekooyin dhab ah halkan ayaa lagu dari doonaa marka ardaydu ogolaadaan.",placeholderText:"Meel sheeko",
+        faqEyebrow:"Jawaabo degdeg ah",faqTitle:"Su'aalaha inta badan la isweydiiyo",faqSource:"Shuruudaha iyo taariikhaha hadda jirta mar walba ka hubi ilaha rasmiga ah ee jaamacadda ama dowladda.",q1:"Muxuu igu filan yahay in aan codsado?",a1:"Shuruudaha waxay ku xidhan yihiin jaamacadda iyo heerka. Badanaa baasaboor, shahaado, qoraallo dhibco iyo dukumentiyo luqad ayaa loo baahan karaa. Hubi jaamacadda rasmiga ah wixii ugu dambeeyay.",q2:"Yaa go'aanka ogolaanshaha ugu dambeeya gaara?",a2:"Jaamacaddu ayaa go'aanka ogolaanshaha ugu dambeeya gaarta. Waxaan codsigaaga diyaarinaynaa oo habeynnaa si cad intii suurtagal ah.",q3:"Sidee buu nidaamka fiisaha u shaqeeyaa?",a3:"Ogolaanshaha ka dib, raac tilmaamaha safaaradda ama qunsuliyadda Turkiga ee dalkaga. Xeerarka ugu dambeeya mar walba ka hubi ilo rasmi ah.",q4:"Immisa lacag ayaan diyaarinayaa?",a4:"Qiimaha way kala duwan yihiin. Isticmaal tusaha kharashka oo jaamacadaha ka weydiiso kharashka hadda. Safarka iyo dukumentiyada hal mar u diyaari.",q5:"Ma iga caawin kartaa hoy ama guri?",a5:"Taageero dhammeystiran waxay ku jiri kartaa tilmaamo xulasho hoy. Ma dammaanad qaadayno helitaanka ama shuruudaha kirada ee dhinac saddexaad.",q6:"Turki ma u baahanahay ama Ingiriisi?",a6:"Waxay ku xiran tahay koorsada. Qaar waxay rabaan Turkiga, qaarna Ingiriiska, qaarna shahaado luqad. Jaamacadda ka hubi shuruudaha.",q7:"Ma ammaan baa Turkiga aniga iyo qoyskayga?",a7:"Amaan waa ku kala duwan tahay magaalo iyo xaalad. Hubi talada safarka rasmiga ah iyo macluumaadka jaamacadda, una diyaar garow hoyga iyo caymiska.",q8:"Ma qoyskaygu bixi karaa adeegga iyo jaamacadda?",a8:"Qof qoyska ah ama kafaale qaade ayaa lacagta qaban kara. Lacagta la-taliyaha way ka duwan tahay. Lacagaha jaamacadda si toos ah ayay u galaan jaamacadda.",
+        applyEyebrow:"Halkan ka bilow",applyTitle:"La-talin codsi bilaash ah",applyIntro:"Qaar ka mid ah faahfaahinta noo sheeg. Waxaan kuu diyaarin doonnaa fariin WhatsApp ah.",fullName:"Magaca buuxa",country:"Dalka",whatsapp:"Lambarka WhatsApp",email:"Email (ikhtiyaar)",school:"Dugsigii ugu dambeeyay",gpa:"Celceliska dhibcaha",department:"Qeybta aad xiiseynayso",studyLanguage:"Luqqada waxbarashada",startPeriod:"Xilliga bilowga",notes:"Faallo",notesPlaceholder:"Su'aalo ama macluumaad dheeraad ah",choose:"Dooro",sendWhatsApp:"U dir WhatsApp",privacyLine:"Macluumaadkaaga waxaan u isticmaalnaa oo keliya inaan codsigaaga caawino.",successTitle:"Fariintaada WhatsApp waa diyaar",
+        aboutTitle:"Ku saabsan hayyaan",aboutStory:"Waxaan ku noolahay Turkiga oo aniga qudhaydu waa marey nidaamkan. Waxaan aas-aasay hayyaan si aan ardayda Soomaaliyeed si cad oo daacad ah u caawiyo, anigoon balan ku jirin.",transparency:"Daacadnimo:",transparencyText:"Go'aannada ogolaanshaha waxay ka tirsan yihiin jaamacadaha. Lacagta la-taliyaha way ka duwan tahay dhammaan lacagaha jaamacadda.",companyLabel:"Shirkadda",addressLabel:"Cinwaanka",emailLabel:"Email",phoneLabel:"Telefoon",hoursLabel:"Saacadaha shaqada",
+        contactEyebrow:"Xiriir",contactTitle:"La hadal hayyaan",contactIntro:"Ka hor codsiga su'aalo weydii.",quickLinks:"Xiriir degdeg ah",legal:"Sharci",privacy:"Asturnaanta",terms:"Shuruudaha",footerTag:"Jidkaaga waxbarashada Turkiga",rights:"Xuquuqda oo dhan way dhowrsan tahay."
+      }
+    };
+
+    const $ = (selector, scope=document) => scope.querySelector(selector);
+    const $$ = (selector, scope=document) => [...scope.querySelectorAll(selector)];
+    function applyLanguage(lang){
+      const dict=translations[lang] || translations.en;
+      document.documentElement.lang=lang;
+      $$("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(dict[key]) el.innerHTML=dict[key];});
+      $$("[data-i18n-placeholder]").forEach(el=>{const key=el.dataset.i18nPlaceholder;if(dict[key]) el.placeholder=dict[key];});
+      $$("[data-i18n-aria-label]").forEach(el=>{const key=el.dataset.i18nAriaLabel;if(dict[key]) el.setAttribute("aria-label",dict[key]);});
+      $$("[data-lang]").forEach(btn=>{const active=btn.dataset.lang===lang;btn.classList.toggle("active",active);btn.setAttribute("aria-pressed",String(active));});
+      document.querySelector('meta[name="description"]').setAttribute("content",lang==="so"?"HAYAAN waxay ardayda Soomaaliyeed ku caawisaa qorsheynta waxbarashada Turkiga.":"HAYAAN helps Somali students prepare to study in Türkiye with clear, honest application guidance.");
+      document.title=lang==="so"?`${CONFIG.brandName} — Jidkaaga waxbarashada Turkiga`:`${CONFIG.brandName} — Your path to studying in Türkiye`;
+      document.querySelector('meta[property="og:title"]').setAttribute("content",document.title);
+      document.querySelector('meta[property="og:description"]').setAttribute("content",lang==="so"?"Tilmaamo cad oo daacad ah ardayda Soomaaliyeed ee Turkiga waxbaraneysa.":"Clear, honest guidance for Somali students planning to study in Türkiye.");
+      localStorage.setItem("hayyaan-lang",lang);
+    }
+
+    function waUrl(text=""){
+      const base=`https://wa.me/${CONFIG.whatsapp}`;
+      return text?`${base}?text=${encodeURIComponent(text)}`:base;
+    }
+    function applyConfig(){
+      $$(".config-brand").forEach(el=>el.textContent=CONFIG.brandName);
+      $$(".wa-link").forEach(a=>a.href=waUrl(a.classList.contains("wa-link") && a.closest("#apply")?"":""));
+      $$(".config-whatsapp").forEach(el=>el.textContent=CONFIG.whatsapp);
+      $$(".config-phone").forEach(el=>el.textContent=CONFIG.phone);
+      $$(".config-phone-link").forEach(el=>el.href=`tel:${CONFIG.phone}`);
+      $$(".config-email").forEach(el=>el.textContent=CONFIG.email);
+      $$(".config-email-link").forEach(el=>el.href=`mailto:${CONFIG.email}`);
+      $$(".config-address").forEach(el=>el.textContent=CONFIG.address);
+      $$(".package-pay").forEach(a=>{
+        a.href=CONFIG.paymentUrl.startsWith("[")?"#":CONFIG.paymentUrl;
+        if(CONFIG.paymentUrl.startsWith("[")){
+          a.addEventListener("click",e=>e.preventDefault());
+        }
+      });
+      $$("[data-social]").forEach(el=>el.href=CONFIG.socials[el.dataset.social]&&CONFIG.socials[el.dataset.social].startsWith("[")?"#":CONFIG.socials[el.dataset.social]);
+    }
+
+    $$("[data-lang]").forEach(btn=>btn.addEventListener("click",()=>applyLanguage(btn.dataset.lang)));
+    const menuBtn=$(".menu-btn"),navLinks=$(".nav-links");
+    function setMenuOpen(open){
+      navLinks.classList.toggle("open",open);
+      menuBtn.setAttribute("aria-expanded",String(open));
+      menuBtn.textContent=open?"×":"☰";
+      menuBtn.setAttribute("aria-label",translations[document.documentElement.lang][open?"menuClose":"menuOpen"]);
+      document.body.classList.toggle("menu-open",open);
+    }
+    menuBtn.addEventListener("click",()=>setMenuOpen(!navLinks.classList.contains("open")));
+    $$(".nav-links a").forEach(a=>a.addEventListener("click",()=>setMenuOpen(false)));
+    $$("[data-legal]").forEach(button=>button.addEventListener("click",()=>alert(translations[document.documentElement.lang][button.dataset.legal==="privacy"?"privacyText":"termsText"])));
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
+    $$(".reveal").forEach(el=>observer.observe(el));
+    $("#year").textContent=new Date().getFullYear();
+
+    $("#application-form").addEventListener("submit",e=>{
+      e.preventDefault();
+      if(!e.currentTarget.checkValidity()){e.currentTarget.reportValidity();return;}
+      const data=Object.fromEntries(new FormData(e.currentTarget).entries());
+      const lang=document.documentElement.lang;
+      const label=(key)=>translations[lang][key]||key;
+      const greeting=lang==="so"?`Salaan ${CONFIG.brandName}, waxaan rabaa la-talin codsi.`:`Hello ${CONFIG.brandName}, I would like an application consultation.`;
+      const department=$("#department").selectedOptions[0].textContent;
+      const studyLanguage=$("#language").selectedOptions[0].textContent;
+      const startPeriod=$("#start").selectedOptions[0].textContent;
+      const message=`${greeting}\n\n${label("fullName")}: ${data.fullName}\n${label("country")}: ${data.country}\n${label("whatsapp")}: ${data.whatsapp}\n${label("email")}: ${data.email||"-"}\n${label("school")}: ${data.school}\n${label("gpa")}: ${data.gpa}\n${label("department")}: ${department}\n${label("studyLanguage")}: ${studyLanguage}\n${label("startPeriod")}: ${startPeriod}\n${label("notes")}: ${data.notes||"-"}`;
+      $("#success-summary").textContent=lang==="so"?`Codsi ${data.fullName} — ${department}`:`Application for ${data.fullName} — ${department}`;
+      $("#form-success").style.display="block";
+      window.open(waUrl(message),"_blank","noopener,noreferrer");
+    });
+
+    applyConfig();
+    applyLanguage(localStorage.getItem("hayyaan-lang")==="en"?"en":"so");
+    if("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+  </script>
+</body>
+</html>
